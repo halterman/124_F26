@@ -1,0 +1,3 @@
+dividend = int(input('Please enter dividend: '))
+divisor = int(input('Please enter divisor: '))
+print(f'{dividend}/{divisor} = {dividend/divisor}')
