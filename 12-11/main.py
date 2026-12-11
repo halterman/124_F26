@@ -10,6 +10,10 @@ if __name__ == "__main__":
     circ1.expand(-3)
     print('(Expand circ1 by -3)')
     print('circ1:', circ1)
+
+    circ1.expand(-20)
+    print('(Expand circ1 by -20)')
+    print('circ1:', circ1)
     
     circ1.move(Point(0, 0))
     print('(Move circ1 to (0, 0))')

@@ -25,7 +25,7 @@ class Circle:
         self.radius = radius
 
     def __repr__(self) -> str:
-        pass # Replace with your code
+        return f'Circle: {self.center}, {self.radius}'
 
     def area(self) -> float:
         """ Returns the area of the circle object. """
@@ -39,15 +39,18 @@ class Circle:
         """ Increases the radius of a circle by the given amount. 
             A negative amt decreases the circle's radius but
             does not shrink it below zero. """
-        pass # Replace with your code
+        self.radius += amt
+        if self.radius < 0:
+            self.radius = 0   # Or check it first
 
     def move(self, pt: Point) -> None:
         """ Relocates a circle's center to the coordinates of the 
             given point. """
-        pass # Replace with your code 
+        self.center.x = pt.x
+        self.center.y = pt.y
 
     def intersect(self, other: Circle) -> bool:
         """ Returns True if the other circle object
             overlaps this circle object (self); otherwise,
             returns false. """
-        pass # Replace with your code
+        return distance(self.center, other.center) < self.radius + other.radius
